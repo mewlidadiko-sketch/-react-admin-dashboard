@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+html, 
+body,
+#root,
+.app,
+.content {
+ height: 100%;
+ width: 100%;
+  font-family: "Source Sans 3", sans-serif;
+}
+.app{
+  display: flex;
+  position: relative;
+  min-height: 100vh;
+  min-width: 0;
+}
+.content {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: hidden;
+}
+@media (max-width: 900px) {
+  .app {
+    min-height: 100dvh;
+  }
+  .content {
+    width: 100%;
+  }
+  .pro-sidebar .pro-menu-item {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  html,
+  body,
+  #root {
+    min-width: 320px;
+  }
+  .MuiDataGrid-toolbarContainer {
+    flex-wrap: wrap;
+  }
+}
+::-webkit-scrollbar{
+  width: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background: #e0e0e0;
+}
+::-webkit-scrollbar-button{
+  background: #888;
+}
+::-webkit-scrollbar-track{
+  background: #555;
+}
